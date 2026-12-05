@@ -8,9 +8,9 @@ return {
     Lua = {
       -- Define runtime properties. Use 'LuaJIT', as it is built into Neovim.
       runtime = { version = 'LuaJIT', path = vim.split(package.path, ';') },
-      diagnostics = { globals = { "vim" } },
       workspace = {
-        library = vim.api.nvim_get_runtime_file("", true)
+        ignoreSubmodules = true,
+        library = { vim.env.VIMRUNTIME }
       },
       format = {
         enable = true,
