@@ -18,5 +18,5 @@ now(function()
   }
 
   -- Enable only one
-  vim.cmd 'color catppuccin'
+  vim.cmd.colorscheme 'catppuccin'
 end)

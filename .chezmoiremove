@@ -2,3 +2,5 @@
 .local/bin/chezmoi
 .local/share/applications/zen.desktop
 .config/mise/conf.d/lsp.toml
+.config/ghostty
+.config/wezterm

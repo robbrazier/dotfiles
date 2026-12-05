@@ -2,4 +2,4 @@
 
 config_dir="$HOME/.config/nvim"
 nvim --cmd "cd $config_dir" $@
-chezmoi add --recursive --exact --quiet "$config_dir"
+chezmoi re-add --recursive "$config_dir"
