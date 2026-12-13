@@ -12,7 +12,7 @@ sudo dnf install --nogpgcheck --repofrompath 'terra,https://repos.fyralabs.com/t
 {{ end -}}
 
 # System Utilities
-install_packages {{ .packages | join " " }} btop util-linux-user perl-File-Compare openssl-devel gcc g++
+install_packages {{ .packages | join " " }} btop util-linux-user perl-File-Compare openssl-devel gcc g++ fd-find
 
 sudo dnf config-manager addrepo --from-repofile=https://download.opensuse.org/repositories/isv:/BrowserWorks/Fedora_{{ .chezmoi.osRelease.versionID }}/isv:BrowserWorks.repo --overwrite
 

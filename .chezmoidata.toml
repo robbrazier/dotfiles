@@ -1,7 +1,6 @@
 packages = [
 	"bat",
 	"curl",
-	"fd-find",
 	"flatpak",
 	"fzf",
 	"git",
@@ -13,7 +12,7 @@ packages = [
 	"tmux",
 	"wget",
 	"zsh",
-  "chezmoi",
+	"chezmoi",
 ]
 flatpakPackages = [
 	"com.github.tchx84.Flatseal",

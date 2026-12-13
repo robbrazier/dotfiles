@@ -6,10 +6,10 @@ install_packages() {
 }
 
 # GUI applications
-install_packages firefox 
+install_packages waterfox-bin 
 
 # System Utilities
-install_packages {{ .packages | join " " }} btop the_silver_searcher udisks2
+install_packages {{ .packages | join " " }} btop fd
 
 if [ -x "$(command -v yay)" ]; then
     get_yay_packages() {
@@ -21,8 +21,8 @@ if [ -x "$(command -v yay)" ]; then
         done
         echo $packages
     }
-    packages="$(get_yay_packages visual-studio-code-bin)"
-    yay -Syu $packages
+#    packages="$(get_yay_packages visual-studio-code-bin)"
+#    yay -Syu $packages
 fi
 
 # vim: set syntax=bash:
