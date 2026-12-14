@@ -4,7 +4,7 @@ local function complete_packages()
   end, vim.pack.get())
 end
 
-vim.api.nvim_create_user_command('PackUpdate', function(info)
+vim.api.nvim_create_user_command('packupdate', function(info)
   if #info.fargs ~= 0 then
     vim.pack.update(info.fargs, { force = info.bang })
   else
@@ -17,19 +17,7 @@ end, {
   complete = complete_packages,
 })
 
-vim.api.nvim_create_user_command('PackUpdateOffline', function(info)
-  if #info.fargs ~= 0 then
-    vim.pack.update(info.fargs, { offline = true })
-  else
-    vim.pack.update(nil, { offline = true })
-  end
-end, {
-  desc = 'Update packages (offline)',
-  nargs = '*',
-  complete = complete_packages,
-})
-
-vim.api.nvim_create_user_command('PackDelete', function(info)
+vim.api.nvim_create_user_command('packdel', function(info)
   vim.pack.del(info.fargs, { force = info.bang })
 end, {
   desc = 'Delete packages',

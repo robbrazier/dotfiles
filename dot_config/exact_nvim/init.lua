@@ -19,7 +19,9 @@ end
 
 Config.add = vim.pack.add
 
-require 'custom.pack'
+if not vim.fn.has('nvim-0.13') then
+  require 'custom.pack'
+end
 
 local gr = vim.api.nvim_create_augroup('custom-config', {})
 Config.new_autocmd = function(event, pattern, callback, desc)
