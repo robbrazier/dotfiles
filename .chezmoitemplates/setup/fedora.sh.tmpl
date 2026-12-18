@@ -8,7 +8,9 @@ install_packages() {
 nobara-sync cli
 {{ else -}}
 sudo dnf update -y
-sudo dnf install --nogpgcheck --repofrompath 'terra,https://repos.fyralabs.com/terra$releasever' terra-release
+if ! rpm -q terra-release &> /dev/null; then
+    sudo dnf install --nogpgcheck --repofrompath 'terra,https://repos.fyralabs.com/terra$releasever' terra-release
+fi
 {{ end -}}
 
 # System Utilities
